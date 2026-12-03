@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "esp32-s3-epaper-1.54",
+      "model": "ESP32-S3-ePaper-1.54",
+      "readme": {
+        "en": "firmware/README.md",
+        "zh": "firmware/README_ZH.md"
+      },
+      "files": [
+        "firmware/ESP32-S3-ePaper-1.54_FactoryOnly_20260415.bin",
+        "firmware/ESP32-S3-ePaper-1.54_FactoryOnly_20260416.bin"
+      ]
+    },
+    {
+      "id": "esp32-s3-touch-epaper-1.54",
+      "model": "ESP32-S3-Touch-ePaper-1.54",
+      "readme": {
+        "en": "firmware/README.md",
+        "zh": "firmware/README_ZH.md"
+      },
+      "files": [
+        "firmware/ESP32-S3-ePaper-1.54_FactoryOnly_20260415.bin",
+        "firmware/ESP32-S3-ePaper-1.54_FactoryOnly_20260416.bin"
+      ]
+    }
+  ]
+}
